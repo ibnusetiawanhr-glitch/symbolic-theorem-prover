@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "symbolic-theorem-prover"
+version = "0.2.0"
+description = "Zero-dependency symbolic theorem prover and formal logic verification engine in Python using Tseitin CNF encoding and CDCL/DPLL solving."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Muhammad Fadhil Dzaki Ibnu Pratama", email = "ibnusetiawanhr@gmail.com" }
+]
+keywords = [
+  "theorem-prover",
+  "formal-verification",
+  "sat-solver",
+  "cdcl",
+  "dpll",
+  "tseitin",
+  "symbolic-logic",
+  "automated-reasoning"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Education",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Scientific/Engineering :: Mathematics",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence"
+]
+
+[project.urls]
+Homepage = "https://github.com/ibnusetiawanhr-glitch/symbolic-theorem-prover"
+Repository = "https://github.com/ibnusetiawanhr-glitch/symbolic-theorem-prover"
+Issues = "https://github.com/ibnusetiawanhr-glitch/symbolic-theorem-prover/issues"
+
+[project.scripts]
+symbolic-prover = "prover:run_verification_suite"
+
+[tool.setuptools]
+py-modules = ["prover"]
